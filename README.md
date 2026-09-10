@@ -1,4 +1,4 @@
-# 🧪 B1-2 Mission — Linux 장애 재현 및 원인 분석
+# 🧪 B4-2 Mission — Linux 장애 재현 및 원인 분석
 
 ## 📌 미션 소개
 
